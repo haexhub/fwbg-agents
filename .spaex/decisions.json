@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "analysis": {
+    "prompt_hash": "aad1b9eb44b8d38d2bb92a30d9806c85710edad91159543012d0d3a0c686372a",
+    "fragments": {
+      "com.github.haexmas.atoms.coding-guideline-python/python": "b9f74250e684754fa371095fd0d8f47ae7896e9db2f83a605e215eb593ece2b1",
+      "com.github.haexmas.atoms.coding-guideline-python/python-testing": "0f62b93adadacac1d438e2018e46def8acab4a55b466e7d8679d87fdbffc6e99",
+      "com.github.haexmas.atoms.general-coding/general-coding": "84bdc8a6fc61e65cba0de9b8fd1ae5a9fbdb43cf18dde2ffee7e24381fc6b9e2",
+      "com.github.haexmas.atoms.ponytail/ponytail": "141aff8ea5c515e4ddd5f9b80cc5fd6d4c90dbb5e40229a20e6a06ad796281ad"
+    }
+  },
+  "open": [
+    {
+      "kind": "duplicate",
+      "summary": "Both passages tell the agent to avoid adding a new dependency when existing means suffice.",
+      "passages": [
+        {
+          "scoped_id": "com.github.haexmas.atoms.coding-guideline-python/python",
+          "text_hash": "b0ef9db3ce2459127537507e2bf40393ff71f4f62d56bd64f09686ea6a9d4042",
+          "text": "- Prefer the standard library and existing project dependencies before adding\n  a new package. Keep dependency additions justified by a real capability or\n  maintenance benefit, not by a shorter one-off expression."
+        },
+        {
+          "scoped_id": "com.github.haexmas.atoms.ponytail/ponytail",
+          "text_hash": "4c562973945914ed6622e8b0c52002246739f4156c6be0345a87b4d18b04d806",
+          "text": "- No new dependency if it can be avoided."
+        }
+      ]
+    },
+    {
+      "kind": "duplicate",
+      "summary": "Both passages require running the formatter, static checks and relevant tests before handoff, and forbid claiming that unrun checks passed.",
+      "passages": [
+        {
+          "scoped_id": "com.github.haexmas.atoms.coding-guideline-python/python",
+          "text_hash": "a9ff15093b69f5a4fe89017c215c61c46552d54f7f4a9f636b30160a3b25ecd7",
+          "text": "- Before handing off a change, run the project's formatter, linter, type\n  checker, and relevant tests. When no project-specific commands exist, a\n  reasonable baseline is `python -m compileall`, the configured test command,\n  and the configured static checks; do not claim checks passed without running\n  them."
+        },
+        {
+          "scoped_id": "com.github.haexmas.atoms.general-coding/general-coding",
+          "text_hash": "4faee003478985615514c17ece6d238eb07bc12d72f63b3166afe8064a186711",
+          "text": "- Before handoff, run the repository's formatter, static checks, and relevant\n  tests. Report what was run and any checks that were unavailable or skipped;\n  do not turn a green-looking diff into an unverified claim."
+        }
+      ]
+    },
+    {
+      "kind": "duplicate",
+      "summary": "Both passages forbid calling asyncio.run() from code that is already running inside an event loop.",
+      "passages": [
+        {
+          "scoped_id": "com.github.haexmas.atoms.coding-guideline-python/python",
+          "text_hash": "864f54a76640337abb57121119d15d045a5b01c71c510c153969ce10fd390c19",
+          "text": "- Keep async code non-blocking. Do not call blocking I/O or CPU-heavy work\n  directly from an event loop; use an appropriate async API or explicitly move\n  the work to a worker. Do not call `asyncio.run()` from code that may already\n  be running inside an event loop."
+        },
+        {
+          "scoped_id": "com.github.haexmas.atoms.coding-guideline-python/python-testing",
+          "text_hash": "8a0e07fac184da1d85882955ae909b79e2fbd3056c9eedae8f0f21a99a908e96",
+          "text": "- For async code, test coroutines with the project's supported async test\n  tooling. Do not call `asyncio.run()` inside an already-running event loop,\n  and do not use sleeps to wait for concurrency. Test cancellation, timeout,\n  cleanup, and ordering assumptions when they affect correctness."
+        }
+      ]
+    },
+    {
+      "kind": "duplicate",
+      "summary": "Both passages say to test observable behavior rather than private implementation details.",
+      "passages": [
+        {
+          "scoped_id": "com.github.haexmas.atoms.coding-guideline-python/python-testing",
+          "text_hash": "b40d11822dc2a8a89a8a9bb2f1675146f0eb6c53715b90d4f5a49589cafd15d6",
+          "text": "- Test observable behavior and public contracts, not private implementation\n  details. A refactor that preserves the contract should not require rewriting\n  the tests."
+        },
+        {
+          "scoped_id": "com.github.haexmas.atoms.general-coding/general-coding",
+          "text_hash": "7a1a0eeaac59bc038091024ce18548618623c02b59b90c1111d5e43808366c25",
+          "text": "- Add or update tests with behavior changes. Test observable behavior and\n  important failure modes, not private implementation details. A test is\n  useful only when it can fail for a real regression."
+        }
+      ]
+    }
+  ],
+  "decisions": {}
+}
