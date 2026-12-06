@@ -5,7 +5,11 @@
     "fragments": {
       "com.github.haexmas.atoms.coding-guideline-python/python": "b9f74250e684754fa371095fd0d8f47ae7896e9db2f83a605e215eb593ece2b1",
       "com.github.haexmas.atoms.coding-guideline-python/python-testing": "0f62b93adadacac1d438e2018e46def8acab4a55b466e7d8679d87fdbffc6e99",
-      "com.github.haexmas.atoms.general-coding/general-coding": "84bdc8a6fc61e65cba0de9b8fd1ae5a9fbdb43cf18dde2ffee7e24381fc6b9e2",
+      "com.github.haexmas.atoms.general-coding/general-coding": "18d30be33aa34af5971fe3853a31f77ffbb6bdcc62b7772f06dc31d552fd61c7",
+      "com.github.haexmas.atoms.git-workflow/conventional-commit-messages": "1a7806e6df198e2fcb750341b41013e6d8fc31c6f4850b3def1f71dac737efc2",
+      "com.github.haexmas.atoms.git-workflow/merge-strategy-no-squash": "b8255b2882a63f58218ec02837a769e93d8bab805f558c277d1167076162498d",
+      "com.github.haexmas.atoms.git-workflow/pr-required-for-main": "578cd17e27834208202bddf5158a3d10f9e2f872d3cc206fdd85d731854dd46a",
+      "com.github.haexmas.atoms.git-workflow/switch-github-account-on-permission-failure": "ff6403797d23cfc248ea8b1cb9bee53f72d2c1a62a9e2e070ed9d12b3d9e0aed",
       "com.github.haexmas.atoms.ponytail/ponytail": "141aff8ea5c515e4ddd5f9b80cc5fd6d4c90dbb5e40229a20e6a06ad796281ad"
     }
   },
