@@ -58,3 +58,4 @@ graphify-out/
 .spaex/manifest.json.lock
 .spaex/composer.log
 .spaex/.stale
+.envrc.local
