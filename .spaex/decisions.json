@@ -1,9 +1,10 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "checked": {
-    "source_hash": "1b7f51502d5db91cfbcd9895535cf80a1092198b7a8a84fa4c39933127b2af3a",
+    "source_hash": "2794b46bcee6ab66dabbee444dfab2cfdc40014d595b5aecbc5690bfcebf48d9",
     "prompt_hash": "aad1b9eb44b8d38d2bb92a30d9806c85710edad91159543012d0d3a0c686372a"
   },
+  "open": [],
   "decisions": {
     "0d2cd399b9a119a03b600e3c906bec535f03641b52dd6e089d8956afaee1d350": {
       "kind": "duplicate",
